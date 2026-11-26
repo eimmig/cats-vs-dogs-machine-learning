@@ -1,0 +1,7 @@
+tensorflow
+kagglehub
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
